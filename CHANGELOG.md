@@ -2,6 +2,12 @@
 
 Notable changes to the Evaplex Home Assistant integration.
 
+## 0.1.3 - 2026-12-30
+
+### Fixed
+
+- The documentation, issue tracker and HACS installation instructions now link directly to [Evaplex/evaplex-iot-homeassistant](https://github.com/Evaplex/evaplex-iot-homeassistant).
+
 ## 0.1.2 - 2026-08-24
 
 ### Added
